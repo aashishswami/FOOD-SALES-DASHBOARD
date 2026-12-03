@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🍕 Food Sales Dashboard
 
 ### 📊 Order & Sales Performance Overview
@@ -15,11 +15,9 @@ trends, and regional sales.
 ------------------------------------------------------------------------
 
 ## 🖼️ Dashboard Preview
+<img width="923" height="341" alt="food-sales-dashboard png" src="https://github.com/user-attachments/assets/6387c73c-8ed4-4bdb-a9df-931384db3c8f" />
 
-> Add your dashboard screenshot to this repository (for example, in an
-> `images` folder) and update the image path below.
 
-![Food Sales Dashboard](images/food-sales-dashboard.png)
 
 ------------------------------------------------------------------------
 
@@ -148,8 +146,7 @@ communicate insights through a dashboard.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 ### ⭐ If you find this project useful, consider giving the repository a star!
 
 **Made with 📊 and Excel**
-:::
+
